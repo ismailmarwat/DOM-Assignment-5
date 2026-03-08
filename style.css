@@ -1,0 +1,83 @@
+body {
+  font-family: system-ui, -apple-system, sans-serif;
+  background: #f8f9fa;
+  margin: 0;
+  padding: 40px 20px;
+  transition: background-color 0.4s ease;
+}
+
+.container {
+  max-width: 700px;
+  margin: 0 auto;
+}
+
+h1 {
+  text-align: center;
+  color: #2c3e50;
+  margin-bottom: 40px;
+}
+
+section {
+  background: white;
+  padding: 24px;
+  margin-bottom: 32px;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+}
+
+h2 {
+  margin-top: 0;
+  color: #34495e;
+  font-size: 1.3rem;
+}
+
+button {
+  padding: 10px 20px;
+  font-size: 1rem;
+  background: #3498db;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+button:hover {
+  background: #2980b9;
+}
+
+button:active {
+  transform: translateY(1px);
+}
+
+input[type="text"] {
+  width: 100%;
+  max-width: 400px;
+  padding: 10px;
+  font-size: 1rem;
+  border: 2px solid #ddd;
+  border-radius: 6px;
+  margin: 12px 0;
+}
+
+#live-output {
+  font-size: 1.1rem;
+  min-height: 1.4em;
+}
+
+#hover-box {
+  width: 220px;
+  height: 120px;
+  background: #ecf0f1;
+  border: 3px solid #7f8c8d;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.2rem;
+  font-weight: bold;
+  color: #2c3e50;
+  transition: all 0.25s ease;
+  margin: 20px auto;
+  cursor: pointer;
+}
